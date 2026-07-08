@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 # Hi, I'm Rishabh Patel 👋
@@ -123,4 +123,4 @@ I build scalable backend systems, Agentic AI applications, and cloud-native serv
 </a>
 
 </p>
-```
+
