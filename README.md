@@ -89,19 +89,7 @@ I build scalable backend systems, Agentic AI applications, and cloud-native serv
 
 ---
 
-## 📈 GitHub Activity
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Powder-03&show_icons=true&include_all_commits=true&hide_border=true&theme=github_dark&rank_icon=github"/>
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Powder-03&theme=github-compact&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
 
 ## 🏆 Achievements
 
