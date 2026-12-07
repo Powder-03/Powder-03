@@ -86,6 +86,7 @@ I build **native iOS applications** with SwiftUI, SwiftData, and modern Apple fr
 | Project | Stack & Highlights |
 | :--- | :--- |
 | **[Payvlo](https://github.com/Powder-03/Payvlo)** | **Python • FastAPI • MCP • UAP/A2A • Razorpay** — Universal Agentic Commerce Node enabling AI buyer agents to discover, negotiate, and settle payments with deterministic financial guardrails (Razorpay Buildathon). |
+| **[UPSCopilot](https://github.com/Powder-03/UPSCopilot)** | **Python • FastAPI • AWS (S3, SQS, DynamoDB, Lambda) • RAG** — Calibrated evaluation engine for UPSC Mains handwritten answers using multimodal vision OCR, Knowledge Base RAG verification, and continuous logprob G-Eval scoring. |
 | **[v-route](https://github.com/Powder-03/v-route)** | **Python • Redis • Apache Kafka** — High-throughput API Gateway with semantic Redis caching, Kafka-powered telemetry ingestion, and event-driven architecture. |
 | **[DocLearn AI](https://github.com/Powder-03/DocLearn)** | **Python • LLM Workflows** — AI-powered personalized learning platform converting unstructured documents into structured knowledge. |
 | **[Bookly](https://github.com/Powder-03/Bookly)** | **Python • FastAPI • Redis • Celery** — Production-style REST API implementing Clean Architecture, RBAC, async endpoints, caching, and background workers. |
